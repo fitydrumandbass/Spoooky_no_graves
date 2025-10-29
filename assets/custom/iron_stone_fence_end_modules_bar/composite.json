@@ -1,0 +1,152 @@
+{
+  "version": 1,
+  "components": [
+    {
+      "name": "core::Transform",
+      "data": {
+        "512": {
+          "json": {
+            "position": {
+              "x": 0,
+              "y": 2.0295579452067614,
+              "z": 4.266571044921875
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "scale": {
+              "x": 2,
+              "y": 3.2126917839050293,
+              "z": 2
+            },
+            "parent": 0
+          }
+        },
+        "513": {
+          "json": {
+            "position": {
+              "x": 0,
+              "y": 2.0295579452067614,
+              "z": -4.266571044921875
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "scale": {
+              "x": 2,
+              "y": 3.2126917839050293,
+              "z": 2
+            },
+            "parent": 0
+          }
+        },
+        "514": {
+          "json": {
+            "position": {
+              "x": 0,
+              "y": -2.0295579452067614,
+              "z": -4.266571044921875
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "scale": {
+              "x": 2,
+              "y": 3.866957664489746,
+              "z": 2
+            },
+            "parent": 0
+          }
+        },
+        "515": {
+          "json": {
+            "position": {
+              "x": 0,
+              "y": -2.0295579452067614,
+              "z": 4.266571044921875
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "w": 1
+            },
+            "scale": {
+              "x": 2,
+              "y": 3.866957664489746,
+              "z": 2
+            },
+            "parent": 0
+          }
+        }
+      }
+    },
+    {
+      "name": "core::GltfContainer",
+      "data": {
+        "512": {
+          "json": {
+            "src": "{assetPath}/Fence_Iron_End.glb",
+            "visibleMeshesCollisionMask": 0,
+            "invisibleMeshesCollisionMask": 3
+          }
+        },
+        "513": {
+          "json": {
+            "src": "{assetPath}/Fence_Iron_End.glb",
+            "visibleMeshesCollisionMask": 0,
+            "invisibleMeshesCollisionMask": 3
+          }
+        },
+        "514": {
+          "json": {
+            "src": "{assetPath}/Fence_Iron_End.glb",
+            "visibleMeshesCollisionMask": 0,
+            "invisibleMeshesCollisionMask": 3
+          }
+        },
+        "515": {
+          "json": {
+            "src": "{assetPath}/Fence_Iron_End.glb",
+            "visibleMeshesCollisionMask": 0,
+            "invisibleMeshesCollisionMask": 3
+          }
+        }
+      }
+    },
+    {
+      "name": "core-schema::Name",
+      "data": {
+        "512": {
+          "json": {
+            "value": "Iron & Stone Fence End Module_2_3_4"
+          }
+        },
+        "513": {
+          "json": {
+            "value": "Iron & Stone Fence End Module_2_4"
+          }
+        },
+        "514": {
+          "json": {
+            "value": "Iron & Stone Fence End Module_2"
+          }
+        },
+        "515": {
+          "json": {
+            "value": "Iron & Stone Fence End Module_2_3"
+          }
+        }
+      }
+    }
+  ]
+}
